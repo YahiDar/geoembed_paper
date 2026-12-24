@@ -123,6 +123,18 @@
 % \printAffiliationsAndNotice{\icmlEqualContribution}
 
 \begin{abstract}
+  %figures and tables needed:
+
+  %Introduction: hook
+  
+  %%Related work: datasets table maybe?
+  
+  %Method: model architecture, maybe with additional clarficiation
+  
+  %metrics & comparisons: main table of results
+  
+  %figures for: label efficiency, robustness/incomplete data, new downstream tasks. 
+
   Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.
   Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. 
 
@@ -150,7 +162,7 @@ These methods however faced a multitude of problems, ranging from the limitation
 A large limitation was the inclusion of geolocation (coordinates), which has always reported consistent embedding space collapse \cite{}. 
 Nonetheless, state-of-the-art work shifted to tackle multimodal design that relies mostly on self-supervised learning (SSL) \cite{} to generate task-agnostic representations that can transfer well, especially within limited labels. While this has seen promising results in traditional downstream tasks such as housing price prediction, land cover/use, and urban classification \cite{}, they remained rigid in their design pipelines, being restricted by input/output modalities, resolution, and the fact that urban data become heavily heterogeneous on different scales \cite{}.
 
-Despite this expansion in geospatial AI, tasks remained constrained in scope, where representations for social objectives remained isolated from others designed for meteorological tasks \cite{}. While there have been attempts at exploring building task-agnostic representations \cite{}, there are no attempts at building data efficient and temporally progressive embeddings.
+Despite this expansion in geospatial AI, tasks remained constrained in scope, where, for instance, representations for social objectives remained isolated from others designed for meteorological tasks \cite{}. While there have been attempts at exploring building task-agnostic representations \cite{}, there are no attempts at building data efficient and temporally progressive embeddings.
 Works like \cite{} explored multiple approaches to deal with sparse data, patchy modalities, and irregular data distributions, but a mix of all these issues in addition to the heterogeneous nature (spatially and temporally) of urban data has not been explored to date. 
 Lastly, a major issue in the literature is the lack of equal training-testing setup, where methods either train on different dataset, test on different datasets, or in some cases, trains and tests on different datasets. 
 
@@ -163,23 +175,56 @@ Within this context, UrbanEmbedder outperforms state-of-the-art methods in an eq
 Our contributions, summarized, are:
 
 \begin{itemize}
-  \item Present UrbanEmbedder, a task-agnostic model \& learning framework that outperforms state-of-the-art representation models on 39 tasks across 5 distinct domains
-  \item We show that our framework is efficient in data, and robust with missing modalities, enabling our model to preserve its robustness even when dealing with heavily limited resources
+  \item Present UrbanEmbedder, a task-agnostic model \& learning framework that outperforms state-of-the-art representation models on 39 tasks across 5 distinct domains.
+  \item We show that our framework is data/label efficient and designed to operate with the irregularity of geospatial data in mind, allowing robustly consistent performance even when limited in resources.
   \item We share and publish a standardized large-scale testing pipeline across 39 different tasks and 5 domains that can be used to equalize training and testing setup for urban areas.
 \end{itemize}
 
-- source overlap
+\textbf{Conflict of Interest Disclosure.} The authors declare no conflict of interest related to this work.
 
-- fair comparison on similar inputs
-- multi-boundary input processing
-- label efficiency, sparse training, and year transfer
-- we focus on urban, but we dont disregard rural
+% - source overlap
+% - fair comparison on similar inputs
+% - multi-boundary input processing
+% - label efficiency, sparse training, and year transfer
+% - we focus on urban, but we dont disregard rural
 
 
 \section{Related Work}
+
+\subsection{Representation Learning in Geospatial Foundation Models}
+
+need for representation learning to reduce the overwhelming size of data > foundation models. This requires also a lot of data, so data efficient and label efficient models are lacking/missing
+
+\subsection{Designs for Multi-scale Geospatial Representations}
+
+ different scopes, but lack of one set of embeddings for more than one set of scopes. a lot of downstream tasks are also limited by resolutions, so we need a multi-scale tool for that.
+
+
+\subsection{Datasets} %could skip this section
+
+the big models dont share the data, same collection of datasets on sparse scopes. no single dataset that tests differnet scopes, so we introduce a new dataset.
+
+
 \section{Methods}
+
+\subsection{Intuition \& Overview}
+\subsection{Details}
+\subsection{Design \& Data}
+
 \section{Experiments}
+\subsection{Setup}
+\subsubsection{Pretraining}
+\subsubsection{Downstream Tasks}
+\subsection{Metrics \& Comparisons}
+
+
 \section{Discussion \& Ablation}
+\subsection{Label Efficiency}
+\subsection{Robustness \& Incomplete Data}
+\subsection{New Downstream Tasks}
+\subsection{Rest of the ablation}
+
+
 \section{Conclusion}
 
 
