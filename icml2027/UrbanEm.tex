@@ -62,8 +62,7 @@
 \begin{document}
 
 \twocolumn[
-  \icmltitle{Submission and Formatting Instructions for \\
-    International Conference on Machine Learning (ICML 2027)}
+  \icmltitle{Towards a General Design for Location-Free Urban Embeddings}
 
   % It is OKAY to include author information, even for blind submissions: the
   % style file will automatically remove it for you unless you've provided
@@ -124,12 +123,68 @@
 % \printAffiliationsAndNotice{\icmlEqualContribution}
 
 \begin{abstract}
-  This document provides a basic paper template and submission guidelines.
-  Abstracts must be a single paragraph, ideally between 4--6 sentences long.
-  Gross violations will trigger corrections at the camera-ready phase.
+  Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.
+  Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. 
+
+  ---- ABSTRACT SPACE HOLDER
+  
+  Measured through an extensive evaluation across 39 tasks, our contributions are summarized as: 1) a model that generates embeddings that can be used at different resolutions and urbanity levels, 2) exploring new downstream tasks and move beyond traditional geospatial tasks, and
+  3) a study on what is needed to create a descriptive urban embedding. Alongside these contributions, we publish the dataset that enabled this project.
 \end{abstract}
 
-\section{Electronic Submission}
+\section{Introduction}
+
+Over the past few decades, we witnessed an unprecedented increase in the number of people living in urban areas, and this number is expected to keep growing \cite{un2025wup}. 
+This excessive urbanization has been reflected in geospatial analysis, where tasks became harder as we shifted from rural settings to highly dense urban cities. 
+The difficulty mostly stemmed from the sparsity of data collection, inability to capture microclimates at high enough resolution, and emerging gaps due to the applicability of the data and the natural complexity of the tasks \cite{}.
+
+In both urban and rural settings, geospatial AI demands large amounts of data and efficient ways to represent them, which commonly relied on remote sensing data \cite{}.
+Remote sensing has historically been robust in representing the top-view of the earth at high spatial resolution, resulting it in being extensively used as an input to many single-task models \cite{}. Remote sensing data however cannot capture the diverse and heterogeneous data that cannot be seen from a top-down view.
+Nonetheless, Geospatial Foundation Models \cite{} emerged as an effort in shifting towards general-purpose models for multimodal domains.
+To represent vast areas of the earth at a small and accessible, but representative data size, works like Alpha Earth \cite{alphaearth} and Tessera \cite{tesserav2} created compressed representations of larger datasets. 
+Nonetheless, these models remain largely limited by the fact that they are dominated by top-down remote sensing signals, hindering most applications in heavily urbanized settings \cite{}.
+
+In the same way language-image models like CLIP \cite{} evolved, expansion beyond remote sensing data towards multi-input multi-output systems was pioneered by works such as \cite{}. 
+This was done mainly by infusing additional ground-level data such as point of interest (POIs), street view data, and location encoding \cite{}. 
+These methods however faced a multitude of problems, ranging from the limitation of modalities being supported, sparsity, patchy, and incomplete nature of various GIS data \cite{}. 
+A large limitation was the inclusion of geolocation (coordinates), which has always reported consistent embedding space collapse \cite{}. 
+Nonetheless, state-of-the-art work shifted to tackle multimodal design that relies mostly on self-supervised learning (SSL) \cite{} to generate task-agnostic representations that can transfer well, especially within limited labels. While this has seen promising results in traditional downstream tasks such as housing price prediction, land cover/use, and urban classification \cite{}, they remained rigid in their design pipelines, being restricted by input/output modalities, resolution, and the fact that urban data become heavily heterogeneous on different scales \cite{}.
+
+Despite this expansion in geospatial AI, tasks remained constrained in scope, where representations for social objectives remained isolated from others designed for meteorological tasks \cite{}. While there have been attempts at exploring building task-agnostic representations \cite{}, there are no attempts at building data efficient and temporally progressive embeddings.
+Works like \cite{} explored multiple approaches to deal with sparse data, patchy modalities, and irregular data distributions, but a mix of all these issues in addition to the heterogeneous nature (spatially and temporally) of urban data has not been explored to date. 
+Lastly, a major issue in the literature is the lack of equal training-testing setup, where methods either train on different dataset, test on different datasets, or in some cases, trains and tests on different datasets. 
+
+To bridge these gaps, we propose \textit{UrbanEmbedder}, a novel method that builds a multi-use pretrained embeddings for urban tasks in various fields including geological, social, ecological, meteorlogical, and urbanization.
+The main problem UrbanEmbedder tackles is the ability to create pretrained location representations that can be used in urban settings without comprimising accuracy in rural settings. 
+Our novel training using newloss and buurtwijklevel training allows us to capture a multi-scale representation of different plots of land without relying on geolocation.
+This design allows our lightweight method to pretrain representations at a fraction of the input data, both spatially and temporally by capturing multi-scale anamolous behaviors across geospatial cells, allowing for efficient design progression that can benefit resource-limited municipalities in adopting this framework.
+Within this context, UrbanEmbedder outperforms state-of-the-art methods in an equal-training setup, where we evaluate it against best performing methods under different training and testing set-ups to ensure historical fairness. 
+
+Our contributions, summarized, are:
+
+\begin{itemize}
+  \item Present UrbanEmbedder, a task-agnostic model \& learning framework that outperforms state-of-the-art representation models on 39 tasks across 5 distinct domains
+  \item We show that our framework is efficient in data, and robust with missing modalities, enabling our model to preserve its robustness even when dealing with heavily limited resources
+  \item We share and publish a standardized large-scale testing pipeline across 39 different tasks and 5 domains that can be used to equalize training and testing setup for urban areas.
+\end{itemize}
+
+- source overlap
+
+- fair comparison on similar inputs
+- multi-boundary input processing
+- label efficiency, sparse training, and year transfer
+- we focus on urban, but we dont disregard rural
+
+
+\section{Related Work}
+\section{Methods}
+\section{Experiments}
+\section{Discussion \& Ablation}
+\section{Conclusion}
+
+
+\break
+
 
 Submission to ICML 2027 will be entirely electronic, via a web site
 (not email). Information about the submission process and \LaTeX\ templates
@@ -386,7 +441,9 @@ column with a horizontal rule of 0.8~inches.\footnote{Multiple footnotes can
 \begin{figure}[ht]
   \vskip 0.2in
   \begin{center}
+    % TODO: replace placeholder with a real figure, e.g.
     \centerline{\includegraphics[width=\columnwidth]{icml_numpapers}}
+  
     \caption{
       Historical locations and number of accepted papers for International
       Machine Learning Conferences (ICML 1993 -- ICML 2008) and International
@@ -633,7 +690,7 @@ for ethics review.
 % references without citing it in the main text, use \nocite
 \nocite{langley00}
 
-\bibliography{example_paper}
+\bibliography{UrbanEm}
 \bibliographystyle{icml2027}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

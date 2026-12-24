@@ -1,0 +1,48 @@
+This is BibTeX, Version 0.99d (TeX Live 2022/dev/Debian)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: UrbanEm.aux
+The style file: icml2027.bst
+Database file #1: UrbanEm.bib
+Warning--I didn't find a database entry for ""
+You've used 11 entries,
+            2773 wiz_defined-function locations,
+            663 strings with 7088 characters,
+and the built_in function-call counts, 5774 in all, are:
+= -- 476
+> -- 462
+< -- 11
++ -- 157
+- -- 146
+* -- 478
+:= -- 947
+add.period$ -- 35
+call.type$ -- 11
+change.case$ -- 80
+chr.to.int$ -- 11
+cite$ -- 22
+duplicate$ -- 230
+empty$ -- 380
+format.name$ -- 159
+if$ -- 1171
+int.to.chr$ -- 1
+int.to.str$ -- 1
+missing$ -- 8
+newline$ -- 63
+num.names$ -- 49
+pop$ -- 165
+preamble$ -- 1
+purify$ -- 70
+quote$ -- 0
+skip$ -- 196
+stack$ -- 0
+substring$ -- 106
+swap$ -- 27
+text.length$ -- 4
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 111
+warning$ -- 0
+while$ -- 43
+width$ -- 0
+write$ -- 153
+(There was 1 warning)

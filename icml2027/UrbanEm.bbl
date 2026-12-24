@@ -1,0 +1,82 @@
+\begin{thebibliography}{11}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Author(2021)]{anonymous}
+Author, N.~N.
+\newblock Suppressed for anonymity, 2021.
+
+\bibitem[Brown et~al.(2025)Brown, Kazmierski, Pasquarella, Rucklidge,
+  Samsikova, Zhang, Shelhamer, Lahera, Wiles, Ilyushchenko, Gorelick, Zhang,
+  Alj, Schechter, Askay, Guinan, Moore, Boukouvalas, and Kohli]{alphaearth}
+Brown, C.~F., Kazmierski, M.~R., Pasquarella, V.~J., Rucklidge, W.~J.,
+  Samsikova, M., Zhang, C., Shelhamer, E., Lahera, E., Wiles, O., Ilyushchenko,
+  S., Gorelick, N., Zhang, L.~L., Alj, S., Schechter, E., Askay, S., Guinan,
+  O., Moore, R., Boukouvalas, A., and Kohli, P.
+\newblock {AlphaEarth Foundations}: An embedding field model for accurate and
+  efficient global mapping from sparse label data.
+\newblock \emph{arXiv preprint arXiv:2507.22291}, 2025.
+
+\bibitem[Duda et~al.(2000)Duda, Hart, and Stork]{DudaHart2nd}
+Duda, R.~O., Hart, P.~E., and Stork, D.~G.
+\newblock \emph{Pattern Classification}.
+\newblock John Wiley and Sons, 2nd edition, 2000.
+
+\bibitem[Feng et~al.(2026)Feng, Jaffer, Shokar, Knezevic, Ball, Sousa, Elvers,
+  Lisaius, Atzberger, Young, Naik, Robinson, Coomes, Madhavapeddy, and
+  Keshav]{tesserav2}
+Feng, Z., Jaffer, S., Shokar, I., Knezevic, J., Ball, J., Sousa, P., Elvers,
+  M., Lisaius, M., Atzberger, C., Young, R., Naik, A., Robinson, N., Coomes,
+  D., Madhavapeddy, A., and Keshav, S.
+\newblock {TESSERA v2}: Scaling pixel-wise earth foundation models.
+\newblock \emph{arXiv preprint arXiv:2607.03949}, 2026.
+
+\bibitem[Kearns(1989)]{kearns89}
+Kearns, M.~J.
+\newblock \emph{Computational Complexity of Machine Learning}.
+\newblock PhD thesis, Department of Computer Science, Harvard University, 1989.
+
+\bibitem[Langley(2000)]{langley00}
+Langley, P.
+\newblock Crafting papers on machine learning.
+\newblock In Langley, P. (ed.), \emph{Proceedings of the 17th International
+  Conference on Machine Learning (ICML 2000)}, pp.\  1207--1216, Stanford, CA,
+  2000. Morgan Kaufmann.
+
+\bibitem[Michalski et~al.(1983)Michalski, Carbonell, and
+  Mitchell]{MachineLearningI}
+Michalski, R.~S., Carbonell, J.~G., and Mitchell, T.~M. (eds.).
+\newblock \emph{Machine Learning: An Artificial Intelligence Approach, Vol. I}.
+\newblock Tioga, Palo Alto, CA, 1983.
+
+\bibitem[Mitchell(1980)]{mitchell80}
+Mitchell, T.~M.
+\newblock The need for biases in learning generalizations.
+\newblock Technical report, Computer Science Department, Rutgers University,
+  New Brunswick, MA, 1980.
+
+\bibitem[Newell \& Rosenbloom(1981)Newell and Rosenbloom]{Newell81}
+Newell, A. and Rosenbloom, P.~S.
+\newblock Mechanisms of skill acquisition and the law of practice.
+\newblock In Anderson, J.~R. (ed.), \emph{Cognitive Skills and Their
+  Acquisition}, chapter~1, pp.\  1--51. Lawrence Erlbaum Associates, Inc.,
+  Hillsdale, NJ, 1981.
+
+\bibitem[Samuel(1959)]{Samuel59}
+Samuel, A.~L.
+\newblock Some studies in machine learning using the game of checkers.
+\newblock \emph{IBM Journal of Research and Development}, 3\penalty0
+  (3):\penalty0 211--229, 1959.
+
+\bibitem[{United Nations}(2025)]{un2025wup}
+{United Nations}.
+\newblock World urbanization prospects 2025: Summary of results.
+\newblock Technical Report UN DESA/POP/2025/TR/NO. 12, United Nations, New
+  York, 2025.
+\newblock URL
+  \url{https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_summary_of_results_final.pdf}.
+
+\end{thebibliography}
