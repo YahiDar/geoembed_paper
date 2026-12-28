@@ -1,14 +1,14 @@
 # Fdb version 4
-["bibtex UrbanEm"] 1798118734.59785 "UrbanEm.aux" "UrbanEm.bbl" "UrbanEm" 1798131569.81893 0
+["bibtex UrbanEm"] 1798484278.40833 "UrbanEm.aux" "UrbanEm.bbl" "UrbanEm" 1798484596.96633 0
   "./UrbanEm.bib" 1798118595.97486 3570 a192764aa67caa637da52b04c5a3b659 ""
   "./icml2027.bst" 1762533924 27147 88eb4aed280e585571f8eac50f39a681 ""
-  "UrbanEm.aux" 1798131569.47833 3273 2d6f4a417fa02861206cbf2c18370825 "pdflatex"
+  "UrbanEm.aux" 1798484596.61589 3381 ac9e7ac0cab87fcf5db82d1e7d2ab4ba "pdflatex"
   (generated)
   "UrbanEm.bbl"
   "UrbanEm.blg"
   (rewritten before read)
-["pdflatex"] 1798131568.25274 "/Users/yahia/Github_repos/geoembed_paper/icml2027/UrbanEm.tex" "UrbanEm.pdf" "UrbanEm" 1798131569.81914 0
-  "/Users/yahia/Github_repos/geoembed_paper/icml2027/UrbanEm.tex" 1798131567.97073 38517 bbe1809c073b43221e43479f4deb1a76 ""
+["pdflatex"] 1798484595.4217 "/Users/yahia/Github_repos/geoembed_paper/icml2027/UrbanEm.tex" "UrbanEm.pdf" "UrbanEm" 1798484596.96655 0
+  "/Users/yahia/Github_repos/geoembed_paper/icml2027/UrbanEm.tex" 1798484595.20434 40588 5daa6905ed690f19ae0ab564ff66b5b7 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/local/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/adobe/courier/pcrr7t.tfm" 1136768653 960 379cc0019370a9e0208a0a3f949f847a ""
@@ -215,10 +215,10 @@
   "/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1770011177 5467155 19efa205003f9ecad95fbbaa6ff24da1 ""
   "/usr/local/texlive/2025/texmf-var/web2c/pdftex/pdflatex.fmt" 1770011025 3345736 5de0fe427f55a62967b1609f26a73a74 ""
   "/usr/local/texlive/2025/texmf.cnf" 1741450484 577 418a7058ec8e006d8704f60ecd22c938 ""
-  "UrbanEm.aux" 1798131569.47833 3273 2d6f4a417fa02861206cbf2c18370825 "pdflatex"
-  "UrbanEm.bbl" 1798118734.73018 3551 5556b337b28e635bfe21ff65d5ddcad4 "bibtex UrbanEm"
-  "UrbanEm.out" 1798131569.06723 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "UrbanEm.tex" 1798131567.97073 38517 bbe1809c073b43221e43479f4deb1a76 ""
+  "UrbanEm.aux" 1798484596.61589 3381 ac9e7ac0cab87fcf5db82d1e7d2ab4ba "pdflatex"
+  "UrbanEm.bbl" 1798484278.5598 3551 5556b337b28e635bfe21ff65d5ddcad4 "bibtex UrbanEm"
+  "UrbanEm.out" 1798484596.20947 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "UrbanEm.tex" 1798484595.20434 40588 5daa6905ed690f19ae0ab564ff66b5b7 ""
   "algorithm.sty" 1762533924 2223 ada3eaa0c1bd465a639433dfafc2fc4e ""
   "algorithmic.sty" 1762533924 7414 ce084815cf0aab483787dbc4bf2ace9c ""
   "fancyhdr.sty" 1762533924 31715 19e60610b63819fe670dfa1cd84a4e94 ""

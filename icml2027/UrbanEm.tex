@@ -62,7 +62,7 @@
 \begin{document}
 
 \twocolumn[
-  \icmltitle{Towards a General Design for Location-Free Urban Embeddings}
+  \icmltitle{Towards a Holistic Design for Analysis-Ready Urban Embeddings}
 
   % It is OKAY to include author information, even for blind submissions: the
   % style file will automatically remove it for you unless you've provided
@@ -125,7 +125,7 @@
 \begin{abstract}
   %figures and tables needed:
 
-  %Introduction: hook
+  %Introduction: hook, make a figure like Tesserav2
   
   %%Related work: datasets table maybe?
   
@@ -150,36 +150,34 @@ Over the past few decades, we witnessed an unprecedented increase in the number 
 This excessive urbanization has been reflected in geospatial analysis, where tasks became harder as we shifted from rural settings to highly dense urban cities. 
 The difficulty mostly stemmed from the sparsity of data collection, inability to capture microclimates at high enough resolution, and emerging gaps due to the applicability of the data and the natural complexity of the tasks \cite{}.
 
-In both urban and rural settings, geospatial AI demands large amounts of data and efficient ways to represent them, which commonly relied on remote sensing data \cite{}.
-Remote sensing has historically been robust in representing the top-view of the earth at high spatial resolution, resulting it in being extensively used as an input to many single-task models \cite{}. Remote sensing data however cannot capture the diverse and heterogeneous data that cannot be seen from a top-down view.
+In both urban and rural settings, geospatial AI demands large amounts of data and efficient ways to represent them, which commonly relied on Earth Observation (EO) data \cite{}.
+EO data has historically been robust in representing the top-view of the earth at high spatial resolution, resulting it in being extensively used as an input to many single-task models \cite{}. EO data however cannot capture the diverse and heterogeneous data that cannot be seen from a top-down view.
 Nonetheless, Geospatial Foundation Models \cite{} emerged as an effort in shifting towards general-purpose models for multimodal domains.
 To represent vast areas of the earth at a small and accessible, but representative data size, works like Alpha Earth \cite{alphaearth} and Tessera \cite{tesserav2} created compressed representations of larger datasets. 
-Nonetheless, these models remain largely limited by the fact that they are dominated by top-down remote sensing signals, hindering most applications in heavily urbanized settings \cite{}.
+Nonetheless, these models remain largely limited by the fact that they are dominated by top-down EO measurements, hindering most applications in heavily urbanized settings \cite{}.
 
-In the same way language-image models like CLIP \cite{} evolved, expansion beyond remote sensing data towards multi-input multi-output systems was pioneered by works such as \cite{}. 
+In the same way language-image models like CLIP \cite{} evolved, expansion beyond EO data towards multi-input multi-output systems was pioneered by works such as \cite{}. 
 This was done mainly by infusing additional ground-level data such as point of interest (POIs), street view data, and location encoding \cite{}. 
 These methods however faced a multitude of problems, ranging from the limitation of modalities being supported, sparsity, patchy, and incomplete nature of various GIS data \cite{}. 
 A large limitation was the inclusion of geolocation (coordinates), which has always reported consistent embedding space collapse \cite{}. 
 Nonetheless, state-of-the-art work shifted to tackle multimodal design that relies mostly on self-supervised learning (SSL) \cite{} to generate task-agnostic representations that can transfer well, especially within limited labels. While this has seen promising results in traditional downstream tasks such as housing price prediction, land cover/use, and urban classification \cite{}, they remained rigid in their design pipelines, being restricted by input/output modalities, resolution, and the fact that urban data become heavily heterogeneous on different scales \cite{}.
 
-Despite this expansion in geospatial AI, tasks remained constrained in scope, where, for instance, representations for social objectives remained isolated from others designed for meteorological tasks \cite{}. While there have been attempts at exploring building task-agnostic representations \cite{}, there are no attempts at building data efficient and temporally progressive embeddings.
+Despite this expansion in geospatial AI, tasks remained constrained in scope, where, for instance, representations for social objectives remained isolated from others designed for meteorological tasks \cite{}. While there have been attempts at exploring building task-agnostic representations \cite{}, there are no attempts at building embeddings that are label efficient in downstream tasks
 Works like \cite{} explored multiple approaches to deal with sparse data, patchy modalities, and irregular data distributions, but a mix of all these issues in addition to the heterogeneous nature (spatially and temporally) of urban data has not been explored to date. 
 Lastly, a major issue in the literature is the lack of equal training-testing setup, where methods either train on different dataset, test on different datasets, or in some cases, trains and tests on different datasets. 
 
-To bridge these gaps, we propose \textit{UrbanEmbedder}, a novel method that builds a multi-use pretrained embeddings for urban tasks in various fields including geological, social, ecological, meteorlogical, and urbanization.
+To bridge these gaps, we propose \textit{UrbanEmbedder}, a novel method that builds a multi-use, pretrained, analysis-ready embeddings for urban tasks in various fields including geological, social, ecological, meteorlogical, and urbanization.
 The main problem UrbanEmbedder tackles is the ability to create pretrained location representations that can be used in urban settings without comprimising accuracy in rural settings. 
 Our novel training using newloss and buurtwijklevel training allows us to capture a multi-scale representation of different plots of land without relying on geolocation.
 This design allows our lightweight method to pretrain representations at a fraction of the input data, both spatially and temporally by capturing multi-scale anamolous behaviors across geospatial cells, allowing for efficient design progression that can benefit resource-limited municipalities in adopting this framework.
 Within this context, UrbanEmbedder outperforms state-of-the-art methods in an equal-training setup, where we evaluate it against best performing methods under different training and testing set-ups to ensure historical fairness. 
 
 Our contributions, summarized, are:
-
 \begin{itemize}
   \item Present UrbanEmbedder, a task-agnostic model \& learning framework that outperforms state-of-the-art representation models on 39 tasks across 5 distinct domains.
   \item We show that our framework is data/label efficient and designed to operate with the irregularity of geospatial data in mind, allowing robustly consistent performance even when limited in resources.
   \item We share and publish a standardized large-scale testing pipeline across 39 different tasks and 5 domains that can be used to equalize training and testing setup for urban areas.
 \end{itemize}
-
 \textbf{Conflict of Interest Disclosure.} The authors declare no conflict of interest related to this work.
 
 % - source overlap
@@ -192,11 +190,25 @@ Our contributions, summarized, are:
 \section{Related Work}
 
 \subsection{Representation Learning in Geospatial Foundation Models}
+\subsubsection{EO-Based Embeddings}
+Due to the large presence and accessibility, EO data have historically been used in many tasks that require spatial understanding \cite{}. 
+With time, access to multiple products at multiple resolutions and temporal variations allowed for a holistic integration of multiple products in large databases \cite{}. 
+The costly nature of downloading, hosting, and computing these large datasets inspired multiple works in analysis-ready EO products \cite{}.
+EO embeddings succeded largely in being applied to tasks that target land cover, vegetation, and seasonal changes.
+Aside from that however, EO embeddings fall short when applied in an urban setting that requires more than a top-down spectral understanding.
 
-need for representation learning to reduce the overwhelming size of data > foundation models. This requires also a lot of data, so data efficient and label efficient models are lacking/missing
+\subsubsection{Locality-aware Embeddings}
+A parallel line of work that aim to build on EO embedding is to incorporate the available urban data into a cohesive set that augments EO embedding. 
+Once we move from EO data, we face the problem of having irregularily distributed and available data. This creates a problem in the heterogeneity of the data, and makes it impossible to get either spatially or temporally uniformly distributed datasets. 
+To tackle this limitation, multiple works built on EO data by incorporating geolocation, street view, and points of interest information, providing tangible urban information \cite{}.
+The urban data is usually non-uniformly spatially distributed, less available, and have a lower spatial resolution, resulting in the need to upsample it, ocassionally broadcasting it, to match the high resolution EO data \cite{}. This setup creates a descriptive embedding that would be missing modalities \cite{}. 
+Robustness against missingness has been tackled before with works like \cite{}, which proposed a Joint Embedding Predictive Architecture (JEPA) based approach to tackle the misingness limitation of urban data. 
+While JEPA reported incredibly good performance in natural image applications \cite{}, a major limitation of its use in its design is susceptibility to dimension collapse, which the reliance on geolocation (coordinates) in geospatial application is infamous for notorious suffering from \cite{}.
+
 
 \subsection{Designs for Multi-scale Geospatial Representations}
 
+After the series of innovation in this field
  different scopes, but lack of one set of embeddings for more than one set of scopes. a lot of downstream tasks are also limited by resolutions, so we need a multi-scale tool for that.
 
 
