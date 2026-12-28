@@ -137,6 +137,7 @@
 
   Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.
   Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. 
+  Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. 
 
   ---- ABSTRACT SPACE HOLDER
   
@@ -145,7 +146,7 @@
 \end{abstract}
 
 \section{Introduction}
-
+\label{sec:introduction}
 Over the past few decades, we witnessed an unprecedented increase in the number of people living in urban areas, and this number is expected to keep growing \cite{un2025wup}. 
 This excessive urbanization has been reflected in geospatial analysis, where tasks became harder as we shifted from rural settings to highly dense urban cities. 
 The difficulty mostly stemmed from the sparsity of data collection, inability to capture microclimates at high enough resolution, and emerging gaps due to the applicability of the data and the natural complexity of the tasks \cite{}.
@@ -178,7 +179,7 @@ Our contributions, summarized, are:
   \item We show that our framework is data/label efficient and designed to operate with the irregularity of geospatial data in mind, allowing robustly consistent performance even when limited in resources.
   \item We share and publish a standardized large-scale testing pipeline across 39 different tasks and 5 domains that can be used to equalize training and testing setup for urban areas.
 \end{itemize}
-\textbf{Conflict of Interest Disclosure.} The authors declare no conflict of interest related to this work.
+% \textbf{Conflict of Interest Disclosure.} The authors declare no conflict of interest related to this work.
 
 % - source overlap
 % - fair comparison on similar inputs
@@ -188,16 +189,16 @@ Our contributions, summarized, are:
 
 
 \section{Related Work}
-
+\label{sec:related_work}
 \subsection{Representation Learning in Geospatial Foundation Models}
-\subsubsection{EO-Based Embeddings}
+% \subsubsection{EO-Based Embeddings}
 Due to the large presence and accessibility, EO data have historically been used in many tasks that require spatial understanding \cite{}. 
 With time, access to multiple products at multiple resolutions and temporal variations allowed for a holistic integration of multiple products in large databases \cite{}. 
 The costly nature of downloading, hosting, and computing these large datasets inspired multiple works in analysis-ready EO products \cite{}.
 EO embeddings succeded largely in being applied to tasks that target land cover, vegetation, and seasonal changes.
 Aside from that however, EO embeddings fall short when applied in an urban setting that requires more than a top-down spectral understanding.
 
-\subsubsection{Locality-aware Embeddings}
+% \subsubsection{Locality-aware Embeddings}
 A parallel line of work that aim to build on EO embedding is to incorporate the available urban data into a cohesive set that augments EO embedding. 
 Once we move from EO data, we face the problem of having irregularily distributed and available data. This creates a problem in the heterogeneity of the data, and makes it impossible to get either spatially or temporally uniformly distributed datasets. 
 To tackle this limitation, multiple works built on EO data by incorporating geolocation, street view, and points of interest information, providing tangible urban information \cite{}.
@@ -206,16 +207,25 @@ Robustness against missingness has been tackled before with works like \cite{}, 
 While JEPA reported incredibly good performance in natural image applications \cite{}, a major limitation of its use in its design is susceptibility to dimension collapse, which the reliance on geolocation (coordinates) in geospatial application is infamous for notorious suffering from \cite{}.
 
 
-\subsection{Designs for Multi-scale Geospatial Representations}
+\subsection{Designs for Multi-scale Multi-task representations}
+The next progression manifested in 
 
-After the series of innovation in this field
+
+
+
  different scopes, but lack of one set of embeddings for more than one set of scopes. a lot of downstream tasks are also limited by resolutions, so we need a multi-scale tool for that.
 
 
-\subsection{Datasets} %could skip this section
+ \subsection{Datasets} %could skip this section
+ Aside from EO data, most works use a collection of data that is gated in different ways. While there exist a plethora of tasks that can be tested 
 
 the big models dont share the data, same collection of datasets on sparse scopes. no single dataset that tests differnet scopes, so we introduce a new dataset.
 
+
+
+After these innovations in the field, we remain with few limitations left to address, which are: \textbf{1) How do we avoid geolocation collapse in urban embedding?}  
+\textbf{2) What do we need to have scale-modular, analysis-ready embedding that tackle a wide range of urban tasks?}
+ \textbf{3) How do we assess different aspects of these embeddings in a publically accessible way?} 
 
 \section{Methods}
 

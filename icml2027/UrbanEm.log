@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2026.2.2)  28 DEC 2026 20:03
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2026.2.2)  28 DEC 2026 20:48
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -741,11 +741,11 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 ]
-LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 177.
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 178.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/psnfss/ts1ptm.fd
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 )
-Underfull \vbox (badness 10000) has occurred while \output is active []
+Underfull \vbox (badness 4072) has occurred while \output is active []
 
 
 
@@ -759,7 +759,7 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 250.
+LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 260.
 (/usr/local/texlive/2025/texmf-dist/tex/latex/psnfss/ot1pcr.fd
 File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
 )
@@ -770,7 +770,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 
 
 [3]
-Overfull \hbox (13.52222pt too wide) in paragraph at lines 309--309
+Overfull \hbox (13.52222pt too wide) in paragraph at lines 319--319
 []\OT1/pcr/m/n/9 dvips -Ppdf -tletter -G0 -o paper.ps paper.dvi[] 
  []
 
@@ -779,14 +779,14 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 
-Underfull \hbox (badness 1371) in paragraph at lines 342--345
+Underfull \hbox (badness 1371) in paragraph at lines 352--355
 \OT1/ptm/m/n/10 (+20) oth-ers) is han-dled au-to-mat-i-cally by sim-ply chang-ing
  []
 
 
 
 
-Underfull \hbox (badness 1755) in paragraph at lines 396--403
+Underfull \hbox (badness 1755) in paragraph at lines 406--413
 \OT1/ptm/m/n/10 (+20) must not ap-pear. If you are us-ing L[]T[]X and the
  []
 
@@ -797,14 +797,14 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 [4]
 LaTeX Font Info:    Font shape `OML/ptm/m/n' in size <10> not available
-(Font)              Font shape `OML/cmm/m/it' tried instead on input line 444.
+(Font)              Font shape `OML/cmm/m/it' tried instead on input line 454.
 
-Underfull \hbox (badness 1189) in paragraph at lines 447--451
+Underfull \hbox (badness 1189) in paragraph at lines 457--461
 []\OT1/ptm/m/n/10 (+20) A sam-ple file with au-thor names is in-cluded in the
  []
 
 
-Underfull \hbox (badness 1460) in paragraph at lines 454--461
+Underfull \hbox (badness 1460) in paragraph at lines 464--471
 []\OT1/ptm/m/n/10 (+20) The pa-per ab-stract should be-gin in the left col-umn,
  []
 
@@ -813,10 +813,10 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-<icml_numpapers.pdf, id=81, 495.8525pt x 392.46625pt>
+<icml_numpapers.pdf, id=79, 495.8525pt x 392.46625pt>
 File: icml_numpapers.pdf Graphic file (type pdf)
 <use icml_numpapers.pdf>
-Package pdftex.def Info: icml_numpapers.pdf  used on input line 502.
+Package pdftex.def Info: icml_numpapers.pdf  used on input line 512.
 (pdftex.def)             Requested size: 234.8775pt x 185.90239pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -828,12 +828,12 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 [6 <./icml_numpapers.pdf>]
-LaTeX Font Info:    Trying to load font information for OMS+ptm on input line 681.
+LaTeX Font Info:    Trying to load font information for OMS+ptm on input line 691.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/psnfss/omsptm.fd
 File: omsptm.fd 
 )
 LaTeX Font Info:    Font shape `OMS/ptm/m/n' in size <10> not available
-(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 681.
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 691.
 
 
 
@@ -868,18 +868,18 @@ Package rerunfilecheck Info: File `UrbanEm.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 28368 strings out of 473190
- 526228 string characters out of 5715801
+ 28373 strings out of 473190
+ 526299 string characters out of 5715801
  935953 words of memory out of 5000000
- 50769 multiletter control sequences out of 15000+600000
- 604118 words of font info for 290 fonts, out of 8000000 for 9000
+ 50773 multiletter control sequences out of 15000+600000
+ 604234 words of font info for 292 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  99i,12n,101p,1054b,737s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on UrbanEm.pdf (9 pages, 208354 bytes).
+Output written on UrbanEm.pdf (9 pages, 208942 bytes).
 PDF statistics:
- 266 PDF objects out of 1000 (max. 8388607)
- 223 compressed objects within 3 object streams
- 79 named destinations out of 1000 (max. 500000)
+ 263 PDF objects out of 1000 (max. 8388607)
+ 220 compressed objects within 3 object streams
+ 77 named destinations out of 1000 (max. 500000)
  72210 words of extra memory for PDF output out of 74296 (max. 10000000)
 
