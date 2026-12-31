@@ -1,4 +1,4 @@
-\begin{thebibliography}{11}
+\begin{thebibliography}{25}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -14,25 +14,77 @@ Brown, C.~F., Kazmierski, M.~R., Pasquarella, V.~J., Rucklidge, W.~J., Samsikova
 \newblock {AlphaEarth Foundations}: An embedding field model for accurate and efficient global mapping from sparse label data.
 \newblock \emph{arXiv preprint arXiv:2507.22291}, 2025.
 
+\bibitem[Cao et~al.(2018)Cao, Zhu, Tu, Li, Cao, Liu, Zhang, and Qiu]{cao2018}
+Cao, R., Zhu, J., Tu, W., Li, Q., Cao, J., Liu, B., Zhang, Q., and Qiu, G.
+\newblock Integrating aerial and street view images for urban land use classification.
+\newblock \emph{Remote Sensing}, 10\penalty0 (10):\penalty0 1553, 2018.
+\newblock \doi{10.3390/rs10101553}.
+
+\bibitem[Cao et~al.(2020)Cao, Tu, Yang, Li, Liu, Zhu, Zhang, Li, and Qiu]{cao2020}
+Cao, R., Tu, W., Yang, C., Li, Q., Liu, J., Zhu, J., Zhang, Q., Li, Q., and Qiu, G.
+\newblock Deep learning-based remote and social sensing data fusion for urban region function recognition.
+\newblock \emph{ISPRS Journal of Photogrammetry and Remote Sensing}, 163:\penalty0 82--97, 2020.
+\newblock \doi{10.1016/j.isprsjprs.2020.02.014}.
+
 \bibitem[Duda et~al.(2000)Duda, Hart, and Stork]{DudaHart2nd}
 Duda, R.~O., Hart, P.~E., and Stork, D.~G.
 \newblock \emph{Pattern Classification}.
 \newblock John Wiley and Sons, 2nd edition, 2000.
 
-\bibitem[Feng et~al.(2026)Feng, Jaffer, Shokar, Knezevic, Ball, Sousa, Elvers, Lisaius, Atzberger, Young, Naik, Robinson, Coomes, Madhavapeddy, and Keshav]{tesserav2}
+\bibitem[Feng et~al.(2026{\natexlab{a}})Feng, Atzberger, Jaffer, Knezevic, Sormunen, Young, Lisaius, Immitzer, Jackson, Ball, Coomes, Madhavapeddy, Blake, and Keshav]{tessera}
+Feng, Z., Atzberger, C., Jaffer, S., Knezevic, J., Sormunen, S., Young, R., Lisaius, M.~C., Immitzer, M., Jackson, T., Ball, J., Coomes, D.~A., Madhavapeddy, A., Blake, A., and Keshav, S.
+\newblock Tessera: Temporal embeddings of surface spectra for earth representation and analysis.
+\newblock In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}, pp.\  34818--34831, June 2026{\natexlab{a}}.
+
+\bibitem[Feng et~al.(2026{\natexlab{b}})Feng, Jaffer, Shokar, Knezevic, Ball, Sousa, Elvers, Lisaius, Atzberger, Young, Naik, Robinson, Coomes, Madhavapeddy, and Keshav]{tesserav2}
 Feng, Z., Jaffer, S., Shokar, I., Knezevic, J., Ball, J., Sousa, P., Elvers, M., Lisaius, M., Atzberger, C., Young, R., Naik, A., Robinson, N., Coomes, D., Madhavapeddy, A., and Keshav, S.
 \newblock {TESSERA v2}: Scaling pixel-wise earth foundation models.
-\newblock \emph{arXiv preprint arXiv:2607.03949}, 2026.
+\newblock \emph{arXiv preprint arXiv:2607.03949}, 2026{\natexlab{b}}.
+
+\bibitem[Hu et~al.(2020)Hu, Li, Mou, Jin, Chen, Jing, Zhu, and Dou]{advance}
+Hu, D., Li, X., Mou, L., Jin, P., Chen, D., Jing, L., Zhu, X., and Dou, D.
+\newblock Cross-task transfer for geotagged audiovisual aerial scene recognition.
+\newblock In \emph{Computer Vision -- ECCV 2020}, Lecture Notes in Computer Science, pp.\  68--84, 2020.
+\newblock \doi{10.1007/978-3-030-58586-0_5}.
 
 \bibitem[Kearns(1989)]{kearns89}
 Kearns, M.~J.
 \newblock \emph{Computational Complexity of Machine Learning}.
 \newblock PhD thesis, Department of Computer Science, Harvard University, 1989.
 
+\bibitem[Klemmer et~al.(2025)Klemmer, Rolf, Robinson, Mackey, and Ru{\ss}wurm]{satclip}
+Klemmer, K., Rolf, E., Robinson, C., Mackey, L., and Ru{\ss}wurm, M.
+\newblock {SatCLIP}: Global, general-purpose location embeddings with satellite imagery.
+\newblock \emph{Proceedings of the AAAI Conference on Artificial Intelligence}, 39\penalty0 (4):\penalty0 4347--4355, 2025.
+\newblock \doi{10.1609/aaai.v39i4.32457}.
+
 \bibitem[Langley(2000)]{langley00}
 Langley, P.
 \newblock Crafting papers on machine learning.
 \newblock In Langley, P. (ed.), \emph{Proceedings of the 17th International Conference on Machine Learning (ICML 2000)}, pp.\  1207--1216, Stanford, CA, 2000. Morgan Kaufmann.
+
+\bibitem[Law et~al.(2019)Law, Paige, and Russell]{law2019}
+Law, S., Paige, B., and Russell, C.
+\newblock Take a look around: Using street view and satellite images to estimate house prices.
+\newblock \emph{ACM Transactions on Intelligent Systems and Technology}, 10\penalty0 (5):\penalty0 1--19, 2019.
+\newblock \doi{10.1145/3342240}.
+
+\bibitem[Liu et~al.(2026)Liu, Qin, Dong, Wang, Feng, Zeng, and Cheng]{beyondalphaearth}
+Liu, J., Qin, Q., Dong, G., Wang, X., Feng, J., Zeng, Z., and Cheng, T.
+\newblock Beyond alphaearth: Toward human-centered geospatial foundation models via poi-guided contrastive learning, 2026.
+\newblock URL \url{https://arxiv.org/abs/2510.09894}.
+
+\bibitem[Lu et~al.(2022)Lu, Tao, Li, Qi, and Li]{lu2022}
+Lu, W., Tao, C., Li, H., Qi, J., and Li, Y.
+\newblock A unified deep learning framework for urban functional zone extraction based on multi-source heterogeneous data.
+\newblock \emph{Remote Sensing of Environment}, 270:\penalty0 112830, 2022.
+\newblock \doi{10.1016/j.rse.2021.112830}.
+
+\bibitem[Mai et~al.(2023)Mai, Lao, He, Song, and Ermon]{csp}
+Mai, G., Lao, N., He, Y., Song, J., and Ermon, S.
+\newblock {CSP}: Self-supervised contrastive spatial pre-training for geospatial-visual representations.
+\newblock In \emph{Proceedings of the 40th International Conference on Machine Learning}, volume 202 of \emph{Proceedings of Machine Learning Research}, pp.\  23498--23515. PMLR, 2023.
+\newblock URL \url{https://proceedings.mlr.press/v202/mai23a.html}.
 
 \bibitem[Michalski et~al.(1983)Michalski, Carbonell, and Mitchell]{MachineLearningI}
 Michalski, R.~S., Carbonell, J.~G., and Mitchell, T.~M. (eds.).
@@ -44,6 +96,12 @@ Mitchell, T.~M.
 \newblock The need for biases in learning generalizations.
 \newblock Technical report, Computer Science Department, Rutgers University, New Brunswick, MA, 1980.
 
+\bibitem[M{\"u}hlematter et~al.(2026)M{\"u}hlematter, Che, Hong, Raubal, and Wiedemann]{urbanfusion}
+M{\"u}hlematter, D.~J., Che, L., Hong, Y., Raubal, M., and Wiedemann, N.
+\newblock {UrbanFusion}: Stochastic multimodal fusion for contrastive learning of robust spatial representations.
+\newblock In \emph{Proceedings of the 43rd International Conference on Machine Learning}, volume 306 of \emph{Proceedings of Machine Learning Research}, pp.\  91006--91063. PMLR, 2026.
+\newblock URL \url{https://proceedings.mlr.press/v306/muhlematter26a.html}.
+
 \bibitem[Newell \& Rosenbloom(1981)Newell and Rosenbloom]{Newell81}
 Newell, A. and Rosenbloom, P.~S.
 \newblock Mechanisms of skill acquisition and the law of practice.
@@ -54,10 +112,34 @@ Samuel, A.~L.
 \newblock Some studies in machine learning using the game of checkers.
 \newblock \emph{IBM Journal of Research and Development}, 3\penalty0 (3):\penalty0 211--229, 1959.
 
+\bibitem[Suel et~al.(2021)Suel, Bhatt, Brauer, Flaxman, and Ezzati]{suel2021}
+Suel, E., Bhatt, S., Brauer, M., Flaxman, S., and Ezzati, M.
+\newblock Multimodal deep learning from satellite and street-level imagery for measuring income, overcrowding, and environmental deprivation in urban areas.
+\newblock \emph{Remote Sensing of Environment}, 257:\penalty0 112339, 2021.
+\newblock \doi{10.1016/j.rse.2021.112339}.
+
+\bibitem[Tu et~al.(2018)Tu, Hu, Li, Cao, Jiang, Li, and Li]{tu2018}
+Tu, W., Hu, Z., Li, L., Cao, J., Jiang, J., Li, Q., and Li, Q.
+\newblock Portraying urban functional zones by coupling remote sensing imagery and human sensing data.
+\newblock \emph{Remote Sensing}, 10\penalty0 (1):\penalty0 141, 2018.
+\newblock \doi{10.3390/rs10010141}.
+
 \bibitem[{United Nations}(2025)]{un2025wup}
 {United Nations}.
 \newblock World urbanization prospects 2025: Summary of results.
 \newblock Technical Report UN DESA/POP/2025/TR/NO. 12, United Nations, New York, 2025.
 \newblock URL \url{https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_summary_of_results_final.pdf}.
+
+\bibitem[Xi et~al.(2022)Xi, Li, Wang, Li, Tarkoma, and Hui]{pgsimclr}
+Xi, Y., Li, T., Wang, H., Li, Y., Tarkoma, S., and Hui, P.
+\newblock Beyond the first law of geography: Learning representations of satellite imagery by leveraging point-of-interests.
+\newblock In \emph{Proceedings of the ACM Web Conference 2022}, pp.\  3308--3316, 2022.
+\newblock \doi{10.1145/3485447.3512149}.
+
+\bibitem[Yong \& Zhou(2024)Yong and Zhou]{musecl}
+Yong, X. and Zhou, X.
+\newblock {MuseCL}: Predicting urban socioeconomic indicators via multi-semantic contrastive learning.
+\newblock In \emph{Proceedings of the Thirty-Third International Joint Conference on Artificial Intelligence}, pp.\  7536--7544, 2024.
+\newblock \doi{10.24963/ijcai.2024/834}.
 
 \end{thebibliography}

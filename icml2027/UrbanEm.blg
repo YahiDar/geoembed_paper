@@ -4,45 +4,45 @@ The top-level auxiliary file: UrbanEm.aux
 The style file: icml2027.bst
 Database file #1: UrbanEm.bib
 Warning--I didn't find a database entry for ""
-You've used 11 entries,
+You've used 25 entries,
             2773 wiz_defined-function locations,
-            663 strings with 7088 characters,
-and the built_in function-call counts, 5774 in all, are:
-= -- 476
-> -- 462
-< -- 11
-+ -- 157
-- -- 146
-* -- 478
-:= -- 947
-add.period$ -- 35
-call.type$ -- 11
-change.case$ -- 80
-chr.to.int$ -- 11
-cite$ -- 22
-duplicate$ -- 230
-empty$ -- 380
-format.name$ -- 159
-if$ -- 1171
-int.to.chr$ -- 1
+            759 strings with 11146 characters,
+and the built_in function-call counts, 16133 in all, are:
+= -- 1375
+> -- 1305
+< -- 20
++ -- 439
+- -- 413
+* -- 1437
+:= -- 2519
+add.period$ -- 91
+call.type$ -- 25
+change.case$ -- 211
+chr.to.int$ -- 24
+cite$ -- 50
+duplicate$ -- 606
+empty$ -- 1031
+format.name$ -- 442
+if$ -- 3343
+int.to.chr$ -- 2
 int.to.str$ -- 1
-missing$ -- 8
-newline$ -- 63
-num.names$ -- 49
-pop$ -- 165
+missing$ -- 21
+newline$ -- 145
+num.names$ -- 105
+pop$ -- 415
 preamble$ -- 1
-purify$ -- 70
+purify$ -- 187
 quote$ -- 0
-skip$ -- 196
+skip$ -- 550
 stack$ -- 0
-substring$ -- 106
-swap$ -- 27
-text.length$ -- 4
+substring$ -- 501
+swap$ -- 122
+text.length$ -- 12
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 111
+type$ -- 265
 warning$ -- 0
-while$ -- 43
+while$ -- 112
 width$ -- 0
-write$ -- 153
+write$ -- 363
 (There was 1 warning)
